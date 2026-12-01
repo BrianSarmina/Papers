@@ -1,0 +1,27 @@
+{
+  "qhed": {
+    "job_id": "dc6ue6anj2vs73dnf1fg",
+    "backend": "ibm_kingston",
+    "submitted": "2026-11-30T21:14:12.982162"
+  },
+  "qpipe": {
+    "job_id": "dc6uhcanj2vs73dnf7p0",
+    "backend": "ibm_kingston",
+    "submitted": "2026-11-30T21:21:00.850680",
+    "q_order": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "ablation": {
+    "job_id": "dc6vf85hdvas73bt5770",
+    "backend": "ibm_kingston",
+    "submitted": "2026-11-30T22:24:43.816162",
+    "q_order": [
+      8
+    ]
+  }
+}
